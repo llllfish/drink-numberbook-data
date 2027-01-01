@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "updated": "2026-12-31",
+  "repo": "llllfish/drink-numberbook-data",
+  "note": "手机端插件拉 index.json 判断版本，再拉 menus/<id>.json 推给手表",
+  "brands": [
+    {
+      "id": "lk",
+      "name": "瑞幸",
+      "digits": 3,
+      "total": 1000,
+      "file": "menus/lk.json",
+      "version": 1
+    },
+    {
+      "id": "hx",
+      "name": "喜茶",
+      "digits": 4,
+      "total": 10000,
+      "file": "menus/hx.json",
+      "version": 1
+    }
+  ]
+}
